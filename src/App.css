@@ -1,38 +1,37 @@
-.App {
-  text-align: center;
+
+
+.category {
+  font-size: 0.7px ;
+  text-transform: uppercase;
+  color: cyan ;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.state {
+  color: black;
+  font-size: 0.9px ;
+  margin: 5px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.transport {
+  background: whitesmoke;
+  padding: 8px;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-size: 0.8px;
+  color: charcoal;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.accessibility-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.75px ;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.easy { background: greenyellow ; text-decoration-color: greenyellow; }
+.moderate { background: #fff3cd; color: yellow; }
+.difficult { background: #f8d7da; color: red; }
